@@ -12,6 +12,10 @@ Tags should follow this general format: `prefix-v.x.y.z`
 Note that tagging is somewhat subjective and updates should probably be discussed with other members of the dev team to come to a consensus on the update number.
 
 ### Prefixes
+
+- `gccxxx`: Debian-based [GCC dockerhub](https://hub.docker.com/_/gcc/) base image version `xxx`
+- `centosxxx`: [Centos dockerhub](https://hub.docker.com/_/centos) base image version `xxx`
+- `hlm-fates':
  
 
 ## Steps to tag a PR
