@@ -6,12 +6,13 @@ Tags should follow this general format:
 ```
 <prefix>-v.<x>.<y>.<z>
 ```
-for example: `gcc650-v.1.0.0` or `elm-fates-v.0.3.1`.
-
+where:
 - `prefix`: See [Prefixes](#prefixes) subsection below
 - `x`: major stable update
 - `y`: feature update
 - `z`: bug fix update
+
+For example: `gcc650-v.1.0.0` would the first major stable release for the gcc6.50-based  baseos image.  
 
 Note that tagging is somewhat subjective and updates should probably be discussed with other members of the dev team to come to a consensus on the update number.
 
