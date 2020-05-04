@@ -20,7 +20,7 @@ In addition to the specific version tag, ***all*** tag updates should include a 
 
 ### Prefixes
 
-Use the following prefixes to identify the specific dockerfile that has been updated in the most recent pull request.  Note however that a given pull request may have multiple tags associated with it (i.e. the PR updates the `gcc650` based-dockerfile and the `ctsm`-based dockerfile at the same time).    
+Use the following prefixes to identify the specific dockerfile that has been updated in the most recent pull request.  Note however that a given pull request may have multiple tags associated with it (e.g. a PR updates the `gcc650` based-dockerfile and the `ctsm`-based dockerfile at the same time).    
 
 - `gccxxx`: Debian-based [GCC dockerhub](https://hub.docker.com/_/gcc/) base image version `xxx`
 - `centosxxx`: [Centos dockerhub](https://hub.docker.com/_/centos) base image version `xxx`
