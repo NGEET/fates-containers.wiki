@@ -2,7 +2,7 @@
 All pull request merges should be tagged after the fact to identify which particular files have been updated and to facilitate automated builds on dockerhub.  See the [Dockerhub Repository Integration](https://github.com/NGEET/docker-fates-tutorial/wiki/Dockerhub-Repository-Integration) wikipage for more information on automated builds.
 
 ## Tag Versioning Format
-Tags should follow this general format: `<prefix>-v.<x>.<y>.<z>`
+Tags should follow this general format: `<prefix>-v.<x>.<y>.<z>`, for example: `gcc655-v.1.0.0`
 
 - `prefix`: See [Prefixes](#prefixes) subsection below
 - `x`: major stable update
@@ -13,7 +13,7 @@ Note that tagging is somewhat subjective and updates should probably be discusse
 
 ### Prefixes
 
-Use the following prefixes to identify the dockerfile that has been updated in the most recent pull request.  Note that each tag should have one prefix only.  That said, a given pull request may have multiple tags associated with it.
+Use the following prefixes to identify the specific dockerfile that has been updated in the most recent pull request.  Note that each tag should have one prefix only.  That said, a given pull request may have multiple tags associated with it.
 
 - `gccxxx`: Debian-based [GCC dockerhub](https://hub.docker.com/_/gcc/) base image version `xxx`
 - `centosxxx`: [Centos dockerhub](https://hub.docker.com/_/centos) base image version `xxx`
