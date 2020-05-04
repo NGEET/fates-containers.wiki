@@ -16,16 +16,20 @@ For example: `gcc650-v.1.0.0` would the first major stable release for the gcc6.
 
 Note that tagging is somewhat subjective and updates should probably be discussed with other members of the dev team to come to a consensus on the update number.
 
+In addition to the specific version tag, ***all*** tag updates should include a `<prefix}-latest` tag as well.  This is to make sure that dockerhub always tags the latest version so that the `docker pull` request, if missing a specific version, will always grab the latest version.
+
 ### Prefixes
 
-Use the following prefixes to identify the specific dockerfile that has been updated in the most recent pull request.  Note that each tag should have one prefix only.  That said, a given pull request may have multiple tags associated with it.
+Use the following prefixes to identify the specific dockerfile that has been updated in the most recent pull request.  Note however that a given pull request may have multiple tags associated with it (i.e. the PR updates the `gcc650` based-dockerfile and the `ctsm`-based dockerfile at the same time).    
 
 - `gccxxx`: Debian-based [GCC dockerhub](https://hub.docker.com/_/gcc/) base image version `xxx`
 - `centosxxx`: [Centos dockerhub](https://hub.docker.com/_/centos) base image version `xxx`
-- `ctsm`: Image based on CTSM host land model
-- `cesm`: Image based on CESM host land model
-- `e3sm`: Image based on E3SM host land model
-- `fates`: Image 
+- `ctsm`: Image with CTSM host land model installed
+- `cesm`: Image with CESM host land model installed
+- `e3sm`: Image with E3SM host land model installed
+- `fates`: Image with FATES model installed
+
+Note that prefixes can and should 'stack' to denote the various combinations of images that depend on other images.  For example `fates-ctsm-gcc650-v.0.2.0` would be the FATES dockerfile update using the CTSM docker image that is itself based on the GCC 6.50 baseos image.
 
 ## Steps to tag a PR
 
