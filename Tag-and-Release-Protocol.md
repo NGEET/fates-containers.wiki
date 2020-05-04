@@ -12,7 +12,7 @@ where:
 - `y`: feature update
 - `z`: bug fix update
 
-For example: `gcc650-v.1.0.0` would the first major stable release for the gcc6.50-based  baseos image.  
+For example: `gcc650-v.1.0.0` would the first major stable release for the gcc6.50-based baseos image.  
 
 Note that tagging is somewhat subjective and updates should probably be discussed with other members of the dev team to come to a consensus on the update number.
 
@@ -22,8 +22,10 @@ Use the following prefixes to identify the specific dockerfile that has been upd
 
 - `gccxxx`: Debian-based [GCC dockerhub](https://hub.docker.com/_/gcc/) base image version `xxx`
 - `centosxxx`: [Centos dockerhub](https://hub.docker.com/_/centos) base image version `xxx`
-- `hlm-fates':
- 
+- `ctsm`: Image based on CTSM host land model
+- `cesm`: Image based on CESM host land model
+- `e3sm`: Image based on E3SM host land model
+- `fates`: Image 
 
 ## Steps to tag a PR
 
