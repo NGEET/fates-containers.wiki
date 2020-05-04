@@ -4,7 +4,7 @@ All pull request merges should be tagged with the updates to identify which part
 ## Tag Format
 Tags should follow this general format: `prefix-v.x.y.z`
 
-- `prefix`: See [Prefixes](##-prefixes) subsection below
+- `prefix`: See [Prefixes](#prefixes) subsection below
 - `x`: major stable update
 - `y`: feature update
 - `z`: bug fix update
