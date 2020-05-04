@@ -2,7 +2,7 @@
 All pull request merges should be tagged after the fact to identify which particular files have been updated and to facilitate automated builds on dockerhub.  See the [Dockerhub Repository Integration](https://github.com/NGEET/docker-fates-tutorial/wiki/Dockerhub-Repository-Integration) wikipage for more information on automated builds.
 
 ## Tag Versioning Format
-Tags should follow this general format: `<prefix>-v.<x>.<y>.<z>`, for example: `gcc655-v.1.0.0`
+Tags should follow this general format: `<prefix>-v.<x>.<y>.<z>`, for example: `gcc650-v.1.0.0` or `elm-fates-v.0.3.1`.
 
 - `prefix`: See [Prefixes](#prefixes) subsection below
 - `x`: major stable update
