@@ -31,6 +31,8 @@ Use the following prefixes to identify the specific dockerfile that has been upd
 
 Note that prefixes can and should 'stack' to denote the various combinations of images that depend on other images.  For example `fates-ctsm-gcc650-v.0.2.0` would be the FATES dockerfile update using the CTSM docker image that is itself based on the GCC 6.50 baseos image.
 
+Note that the above list is not meant to be limiting and can be expended as needed by developer consensus.  At the time of this writing not all of the prefixes have been yet implemented.
+
 ## Steps to tag a PR
 
 1. After merging PR, pull in latest changes and tags to your local master branch.  
