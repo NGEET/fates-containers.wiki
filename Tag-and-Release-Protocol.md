@@ -16,7 +16,7 @@ For example: `gcc650-v.1.0.0` would the first major stable release for the gcc 6
 
 Note that tagging is somewhat subjective and updates should probably be discussed with other members of the dev team to come to a consensus on the update number.
 
-In addition to the specific version tag, ***all*** tag updates should include a `<prefix>-latest` tag as well.  This is to make sure that dockerhub always tags the latest version so that a user's `docker pull` request, if missing a specific version, will always grab the latest version.
+Note that it is *not* necessary to push a `<prefix>-latest` tag.  Dockerhub internal autobuild hooks have been enable to post process the last build with a `latest` tag without git intervention.  See https://github.com/NGEET/docker-fates-tutorial/pull/13 for more information.
 
 ### Prefixes
 
