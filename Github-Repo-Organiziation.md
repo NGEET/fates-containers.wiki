@@ -1,5 +1,3 @@
-# Github Repo Organization
-
 This page explains the rationale behind the github repo organizational structure.
 
 ## Directory Structure Overview
