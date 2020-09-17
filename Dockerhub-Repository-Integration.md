@@ -1,5 +1,3 @@
-# NGEE-Tropics Dockerhub 
-
 This github repo uses webhooks to initiate automatic image builds ("autobuilds") for the [NGEET dockerhub organization](https://hub.docker.com/u/ngeetropics) repos.
 
 ## Autobuilds and Tagging
