@@ -13,14 +13,10 @@ The github repository has the following general organizational structure.  The s
 │   │   │       └── hooks
 │   │   │           └── post_push
 │   │   └── gcc
-│   │       ├── gcc550
-│   │       │   ├── Dockerfile
-│   │       │   └── hooks
-│   │       │       └── post_push
-│   │       ├── gcc650
-│   │       │   ├── Dockerfile
-│   │       │   └── hooks
-│   │       │       └── post_push
+│   │       └── gcc650
+│   │           ├── Dockerfile
+│   │           └── hooks
+│   │               └── post_push
 │   └── fates-ctsm
 │       ├── archive
 │       ├── cime_config
