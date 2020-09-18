@@ -8,7 +8,7 @@
 
 [Docker Overview](https://github.com/NGEET/docker-fates-tutorial/wiki/Docker-Overview)
 
-[Running scripts](https://github.com/NGEET/docker-fates-tutorial/wiki/Running-scripts)
+[Building and running cases](https://github.com/NGEET/docker-fates-tutorial/wiki/Building-and-running-cases)
 
 ## Docker Image Development
 

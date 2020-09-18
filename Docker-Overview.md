@@ -12,7 +12,9 @@ This page gives a brief overview of some docker concepts.  The official overview
 
 ## `docker run` options
 
-The following command format is used to run a docker image to start a docker container: `docker run -ti --rm -v -u $(id -u):(id -g) <external-directory>:<internal-directory> <docker-image>:<image-tag> <optional-calls-to-internal-commands>`.  The option calls to internal commands are discussed in the [running scripts wiki page](https://github.com/NGEET/docker-fates-tutorial/wiki/Running-scripts)
+[Docker run command reference](https://docs.docker.com/engine/reference/run/)
+
+The following command format is used to run a docker image to start a docker container: `docker run -ti --rm -v -u $(id -u):(id -g) <external-directory>:<internal-directory> <docker-image>:<image-tag> <optional-calls-to-internal-commands>`.  The option calls to internal commands are discussed in the [running scripts wiki page](https://github.com/NGEET/docker-fates-tutorial/wiki/Building-and-running-cases)
 
 ### User option `-u`
 
@@ -22,9 +24,13 @@ Given that docker wants to run as `root` inside the container by default, it is 
 
 ### Volume mount option `-v`
 
+[Docker volumes reference](https://docs.docker.com/storage/volumes/)
+
 Docker allows the user to mount external directories to the directories inside the running container.  The option is passed in the form `-v <external-directory>:<internal-directory>`.  It is important to note that if the internal directory does not exist in the container, docker will *create the internal directory on the fly.*
 
 Note that files created across the docker volume mounts will have the same permission structure as the user that is operating inside the container.  Docker wants to run as `root` by default which is dangerous and security issue since volume mounting gives read and write access for the container user by default as well.  As such, the user should pass the `-u` option as discussed in the [user option section](#User-option-`-u`) to make sure the volume mounted folder permissions match their account userid and groupid.  
+
+Finally, it is important to note that *docker volume mounts override the mounted internal folder with the contents of the mounted external folder*.  As such, the user should be careful not to mount to non-empty container directories.
 
 ## Remove container option `--rm`
 
