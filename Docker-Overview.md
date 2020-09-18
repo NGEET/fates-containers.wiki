@@ -15,7 +15,8 @@ This page gives a brief overview of some docker concepts.  The official overview
 [Docker run command reference](https://docs.docker.com/engine/reference/run/)
 
 The following command format is used to run a docker image to start a docker container: 
-```docker run -ti --rm -u $(id -u):(id -g) --hostname docker \
+```
+docker run -ti --rm -u $(id -u):(id -g) --hostname docker \
     -v <external-directory>:<internal-directory> \ 
     <docker-image>:<image-tag> \
     <optional-calls-to-internal-commands>

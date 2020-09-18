@@ -4,7 +4,7 @@ If you are unfamiliar with docker, we recommend first reviewing the [Docker over
 
 ### Script template
 
-A basic template script is provided in the `scripts` directory of this github repo.  This template includes many of the following setup examples discussed below.
+A [basic template script](https://github.com/NGEET/docker-fates-tutorial/blob/master/scripts/template-script-docker-1x1brazil.sh) is provided in the `scripts` directory of this github repo.  This template includes many of the following setup examples discussed below.
 
 ### Supported compilers
 
