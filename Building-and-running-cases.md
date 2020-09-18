@@ -65,7 +65,7 @@ drwxr-xr-x   5 root root  360 Sep 18 22:24 dev
 
 ```
 
-These are provided as the default interface points for passing data back and forth between the container and the user account.  Of these directories, `/inputdata`, `/output`, and `/baselines` have been defined in the cime configuration files as the default locations for `<DIN_LOC_ROOT>`, `<CIME_OUTPUT_ROOT>`, and `<BASELINE_ROOT>` as shown here: https://github.com/NGEET/docker-fates-tutorial/blob/065d576619a3694af95afc6e906e078b392eee2c/docker/fates-ctsm/cime_config/config_machines.xml#L12-L16.  Reference information for machine definitions variables can be found in the [CIME documentation](http://esmci.github.io/cime/versions/master/html/users_guide/machine.html). 
+These are provided as the default interface points for passing data back and forth between the container and the user account.  Of these directories, `/inputdata`, `/output`, and `/baselines` have been defined in the [cime configuration files](https://github.com/NGEET/docker-fates-tutorial/blob/065d576619a3694af95afc6e906e078b392eee2c/docker/fates-ctsm/cime_config/config_machines.xml#L12-L16) as the default locations for `<DIN_LOC_ROOT>`, `<CIME_OUTPUT_ROOT>`, and `<BASELINE_ROOT>`.  Reference information for machine definitions variables can be found in the [CIME documentation](http://esmci.github.io/cime/versions/master/html/users_guide/machine.html). 
 
 To interface with these directories the user must provide access to account directories external to the container for reading and writing data as necessary.  This is facilitated by the use of [docker volume mounts](https://docs.docker.com/storage/volumes/).  An example of using the default mount points is below:
 
@@ -96,7 +96,7 @@ Alternatively, Docker can create directories within the container on the fly the
     ./xmlchange DIN_LOC_ROOT=<container-inputdata-directory>
     ./xmlchange DIN_LOC_ROOT_CLMFORC=<container-inputdata-directory>/atm/datm7
     ```
-    - See [template script](https://github.com/NGEET/docker-fates-tutorial/blob/065d576619a3694af95afc6e906e078b392eee2c/scripts/template-script-docker-1x1brazil.sh#L71-L74) as well
+    - Corresponding [template script section](https://github.com/NGEET/docker-fates-tutorial/blob/065d576619a3694af95afc6e906e078b392eee2c/scripts/template-script-docker-1x1brazil.sh#L71-L74)
 - Corresponding `docker run` command
     ```
     docker run -ti --hostname=docker --u $(id -u):$(id -g) \
