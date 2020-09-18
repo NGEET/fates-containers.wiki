@@ -8,7 +8,7 @@ A [basic template script](https://github.com/NGEET/docker-fates-tutorial/blob/ma
 
 ### Supported compilers
 
-Currently the docker images only support the use of the gcc compilers.  As such the user should make sure to include the `--compiler=gnu`. 
+Currently the docker images only support the use of the gcc compilers.  As such the user should make sure to use `--compiler=gnu` option for the `create_newcase` call.
 
 ### Setting the machine name
 
@@ -18,14 +18,14 @@ When calling `create_newcase` in your script, the `--mach` option should be set 
 ./create_newcase --mach=docker ... 
 ```
 
-The config_compiler.xml and config_machine.xml files have a `docker` entry to tell the host land model where to find the necessary libraries and default settings for a case run in the container.
+The [config_compiler.xml and config_machine.xml files](https://github.com/NGEET/docker-fates-tutorial/tree/master/docker/fates-ctsm/cime_config) have a `docker` entry to tell the host land model where to find the necessary libraries and default settings for a case run in the container.
 
 Evaluating the machine environement variable `HOSTNAME` is a common method to provide build script portability between machines:
 
 ```
 ./create_newcase --mach=${HOSTNAME} ... 
 ```
-If your script uses this method, you must include the `--hostname` option for during the container run:
+If your script uses this method, you must include the `--hostname` option and set it to `docker` when running a container:
 
 ```
 docker run -ti --rm --hostname docker ngeetropic/fates-ctsm-gcc650:latest
@@ -76,7 +76,7 @@ docker run -ti --hostname=docker --u $(id -u):$(id -g) \
     -v <external-baselines-directory>:/baselines   \
     ngeetropics\fates-ctsm-gcc650:latest 
 ```
-Note the use of the `-u` option.  As discusses in the [docker overview wiki page](https://github.com/NGEET/docker-fates-tutorial/wiki/Docker-Overview#user-option--u), this is necessary to use in conjunction with the `-v` option to provide the files created by the container the same user id and group id as your account.
+Note the use of the `-u` option.  As discussed in the [docker overview wiki page](https://github.com/NGEET/docker-fates-tutorial/wiki/Docker-Overview#user-option--u), this is necessary to use in conjunction with the `-v` option to provide the files created by the container the same user id and group id as your account.
 
 Also note that if the script call is not generating or comparing against baselines, the mounting of `/baselines` is not necessary
 
@@ -96,8 +96,8 @@ Alternatively, Docker can create directories within the container on the fly the
     ./xmlchange DIN_LOC_ROOT=<container-inputdata-directory>
     ./xmlchange DIN_LOC_ROOT_CLMFORC=<container-inputdata-directory>/atm/datm7
     ```
-    - Corresponding [template script section](https://github.com/NGEET/docker-fates-tutorial/blob/065d576619a3694af95afc6e906e078b392eee2c/scripts/template-script-docker-1x1brazil.sh#L71-L74)
-- Corresponding `docker run` command
+    - See the corresponding [template script section](https://github.com/NGEET/docker-fates-tutorial/blob/065d576619a3694af95afc6e906e078b392eee2c/scripts/template-script-docker-1x1brazil.sh#L71-L74) for a similar implementation
+- Corresponding `docker run` command that matches volume mount directories specified in the script
     ```
     docker run -ti --hostname=docker --u $(id -u):$(id -g) \
         -v <external-inputdata-directory>:<container-inputdata-directory> \
