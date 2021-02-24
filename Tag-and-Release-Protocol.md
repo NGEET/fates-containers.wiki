@@ -39,6 +39,8 @@ Note that the above list is not meant to be limiting and can be expended as need
     - `git checkout <ngeet/master branch>`
     - `git pull <ngeet/remote repo name> `
 
+    Note that if you have your repo setup to track both the NGEET and your personal remote, you may have a matching tag already created from    testing the autobuild on your personal dockerhub account.  It is recommended that your personal autobuild tests use a tag variation to avoid this.  This will help keep the tags on your local repo clear and reduce the likelihood of pushing the wrong tag to the wrong remote. 
+
 2. Verify that you have the latest tag available by comparing github release/tags page and using:
 
     - `git tag`
